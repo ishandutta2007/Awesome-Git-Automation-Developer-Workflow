@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Git-Automation-Developer-Workflow/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Git-Automation-Developer-Workflow?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Git-Automation-Developer-Workflow/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Git-Automation-Developer-Workflow?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Git-Automation-Developer-Workflow/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Git-Automation-Developer-Workflow?style=social" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -77,9 +77,9 @@ The global CI/CD, Git automation, and developer workflow orchestration market is
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted descending by GitHub stargazers count.* Each repository includes a real-time white social star badge linking to its official stargazers page.
+*Sorted descending by GitHub stargazers count.* Each repository includes a real-time white social Stars_Badge linking to its official stargazers page.
 
-| Project &amp; Star Badge | License | Free Tier / Self-Hosted Limits | Category &amp; Description |
+| Project &amp; Stars_Badge | License | Free Tier / Self-Hosted Limits | Category &amp; Description |
 | :--- | :--- | :--- | :--- |
 | **[jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)** [![Stars](https://img.shields.io/github/stars/jesseduffield/lazygit?style=social&color=white)](https://github.com/jesseduffield/lazygit/stargazers) | MIT | **100% Free Forever** (Zero usage limits) | ⚡ **Terminal Git UI**: Simple terminal UI for git commands, interactive rebase, stage management, and branch conflicts. |
 | **[nektos/act](https://github.com/nektos/act)** [![Stars](https://img.shields.io/github/stars/nektos/act?style=social&color=white)](https://github.com/nektos/act/stargazers) | MIT | **100% Free Forever** (Unlimited local runs) | 🏃 **Local CI Runner**: Run your GitHub Actions locally inside Docker containers for rapid feedback without pushing commits. |
@@ -120,7 +120,7 @@ The global CI/CD, Git automation, and developer workflow orchestration market is
 Contributions are deeply appreciated! You can help expand and improve this catalog by:
 1. 🍴 Forking this repository.
 2. 🌿 Creating a new feature branch (`git checkout -b feature/new-git-tool`).
-3. 📝 Adding the tool with verified starting pricing, star badges, descriptions, and factual documentation.
+3. 📝 Adding the tool with verified starting pricing, Stars_Badges, descriptions, and factual documentation.
 4. 🚀 Submitting a Pull Request.
 
 ---
